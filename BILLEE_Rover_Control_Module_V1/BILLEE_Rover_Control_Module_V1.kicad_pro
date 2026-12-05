@@ -827,7 +827,7 @@
         "uuid": "e701dc98-f022-461d-84b5-6b2dd8d89d58"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR214,#PWR217,#PWR220-222,U38",
     "variants": []
   },
   "sheets": [

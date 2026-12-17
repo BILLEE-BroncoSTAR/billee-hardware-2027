@@ -1,0 +1,47 @@
+From 4cc89be63f4516d2c52ccb7caa1bb078192570e1 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 17 Dec 2026 16:31:39 +0000
+Subject: [PATCH] Read the saved parameter file at boot
+
+setupTopology() never called the autocoded readParameters(), the only
+place FileHandling's prmDb.readParamFile() runs (its readParameters
+phase). /lfs/PrmDb.dat was written by PRM_SAVE_FILE but never read
+back, so every boot came up on default parameter values. Call it after
+configureTopology(), which points prmDb at /lfs/PrmDb.dat, and before
+loadParameters(). Upstream F Prime's reference topology later added
+the same call.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01QYpAWhABY6jMmuTsA9JXnu
+---
+ rp2350Deployment/Top/rp2350DeploymentTopology.cpp | 7 ++++++-
+ 1 file changed, 6 insertions(+), 1 deletion(-)
+
+diff --git a/rp2350Deployment/Top/rp2350DeploymentTopology.cpp b/rp2350Deployment/Top/rp2350DeploymentTopology.cpp
+index e72df07..74bf353 100644
+--- a/rp2350Deployment/Top/rp2350DeploymentTopology.cpp
++++ b/rp2350Deployment/Top/rp2350DeploymentTopology.cpp
+@@ -127,7 +127,7 @@ void configureTopology() {
+ 
+     // The FileHandling subtopology configures prmDb with a relative "PrmDb.dat", which Zephyr
+     // can't resolve. Point it at /lfs. This runs after configComponents() and before
+-    // loadParameters(), so the saved parameters load from here at boot.
++    // readParameters()/loadParameters() (setupTopology), so the saved parameters load from here.
+     FileHandling::prmDb.configure(PARAMETER_FILE);
+ 
+     // Power data products: dpWriter writes into /lfs/dp and dpCat scans it, but neither creates
+@@ -174,6 +174,11 @@ void setupTopology(const TopologyState& state) {
+     configComponents(state);
+     // Project-specific component configuration. Function provided above. May be inlined, if desired.
+     configureTopology();
++    // Autocoded parameter file read: FileHandling's prmDb.readParamFile() (its readParameters
++    // phase). The v4.2.2 Ref template this file came from never calls it, so /lfs/PrmDb.dat was
++    // written by PRM_SAVE_FILE but never read back, and every boot came up on default values.
++    // Must follow configureTopology(), which points prmDb at /lfs/PrmDb.dat.
++    readParameters();
+     // Autocoded parameter loading. Function provided by autocoder.
+     loadParameters();
+     // Autocoded task kick-off (active components). Function provided by autocoder.
+-- 
+2.43.0
+

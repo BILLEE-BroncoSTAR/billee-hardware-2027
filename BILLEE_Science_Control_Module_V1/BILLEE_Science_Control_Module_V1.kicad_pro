@@ -420,7 +420,7 @@
         "uuid": "0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6"
       }
     ],
-    "used_designators": "#PWR66-67,#PWR96-98,#PWR103-118",
+    "used_designators": "#PWR1-125,R1-4,J1-20,#FLG1-5,U1-18,M1-12,SW1-8,P1",
     "variants": []
   },
   "sheets": [

@@ -2033,6 +2033,145 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:+12V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+12V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+12V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+12V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+12V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -2566,6 +2705,16 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 29.21) (xy 72.39 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1abe8f72-053c-4705-ac56-2248a1c333e4")
+	)
+	(wire
+		(pts
 			(xy 31.75 109.22) (xy 39.37 109.22)
 		)
 		(stroke
@@ -2573,6 +2722,16 @@
 			(type default)
 		)
 		(uuid "309cbe42-6a3a-459f-ac1c-fa2b1a8f2feb")
+	)
+	(wire
+		(pts
+			(xy 31.75 58.42) (xy 52.07 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35112177-1274-41ef-84b8-f61f6e5cd876")
 	)
 	(wire
 		(pts
@@ -2586,6 +2745,16 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 44.45) (xy 73.66 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bb5f94d-04ae-4069-9eb6-c078b7e3dcb1")
+	)
+	(wire
+		(pts
 			(xy 31.75 109.22) (xy 31.75 114.3)
 		)
 		(stroke
@@ -2593,6 +2762,16 @@
 			(type default)
 		)
 		(uuid "5e82f4a7-0c34-4e6a-8dd4-43d017dfb9df")
+	)
+	(wire
+		(pts
+			(xy 31.75 50.8) (xy 45.72 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "621f3668-a9f4-4e50-b7c7-7e8c13884fbb")
 	)
 	(wire
 		(pts
@@ -3607,30 +3786,6 @@
 			)
 		)
 	)
-	(global_label "+6V"
-		(shape input)
-		(at 31.75 50.8 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2a05a9c2-7c8e-4190-8787-09deaa3fe8b2")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 35.8636 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "WS1_CENTER"
 		(shape input)
 		(at 31.75 30.48 0)
@@ -3652,30 +3807,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "+6V"
-		(shape input)
-		(at 71.12 44.45 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify right)
-		)
-		(uuid "3fee1fdc-aa00-4511-86da-de27114e2b44")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 67.0064 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -3724,30 +3855,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "+6V"
-		(shape input)
-		(at 69.85 29.21 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify right)
-		)
-		(uuid "626160b9-2cbc-4606-a9e1-9384f1c27896")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 65.7364 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -3849,7 +3956,7 @@
 	)
 	(global_label "PCA_S4"
 		(shape input)
-		(at 71.12 41.91 180)
+		(at 73.66 41.91 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3859,7 +3966,7 @@
 		)
 		(uuid "85d3ab4f-c29f-4150-acb5-e6414df23644")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 65.1195 41.91 0)
+			(at 67.6595 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4039,30 +4146,6 @@
 			)
 		)
 	)
-	(global_label "+6V"
-		(shape input)
-		(at 31.75 58.42 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c15e0350-0ce0-4fe7-b0c9-8e5ac93f4fb5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 35.8636 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "B+"
 		(shape input)
 		(at 184.15 41.91 0)
@@ -4185,7 +4268,7 @@
 	)
 	(global_label "PCA_S3"
 		(shape input)
-		(at 69.85 26.67 180)
+		(at 72.39 26.67 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4195,7 +4278,7 @@
 		)
 		(uuid "e72888d9-736a-440d-95aa-f04de8fa91cd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 63.8495 26.67 0)
+			(at 66.3895 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4377,7 +4460,7 @@
 	)
 	(symbol
 		(lib_id "Motor:Motor_Servo")
-		(at 78.74 44.45 0)
+		(at 81.28 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4388,7 +4471,7 @@
 		(fields_autoplaced yes)
 		(uuid "0a63cffc-6515-411a-a956-6e7187999547")
 		(property "Reference" "M12"
-			(at 87.63 42.7468 0)
+			(at 90.17 42.7468 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4399,7 +4482,7 @@
 			)
 		)
 		(property "Value" "Funnel_Flap_Servo"
-			(at 87.63 45.2868 0)
+			(at 90.17 45.2868 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4410,7 +4493,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 78.74 49.276 0)
+			(at 81.28 49.276 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4421,7 +4504,7 @@
 			)
 		)
 		(property "Datasheet" "http://forums.parallax.com/uploads/attachments/46831/74481.png"
-			(at 78.74 49.276 0)
+			(at 81.28 49.276 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4432,7 +4515,7 @@
 			)
 		)
 		(property "Description" "Servo Motor (Futaba, HiTec, JR connector)"
-			(at 78.74 44.45 0)
+			(at 81.28 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4443,7 +4526,7 @@
 			)
 		)
 		(property "Purchase URL" "https://www.hiwonder.com/products/hps-2027?variant=39832021925975&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic"
-			(at 78.74 44.45 0)
+			(at 81.28 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4482,7 +4565,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0e2d9e70-38aa-48df-88b4-2ae03bfec42c")
-		(property "Reference" "#PWR090"
+		(property "Reference" "#PWR0116"
 			(at 46.99 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4542,7 +4625,7 @@
 		(instances
 			(project "BILLEE_Science_Control_Module_V1"
 				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/d9bdcb07-506c-4c87-923e-d52824c363f0"
-					(reference "#PWR090")
+					(reference "#PWR0116")
 					(unit 1)
 				)
 			)
@@ -4745,7 +4828,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "15be1b3a-0547-4634-b589-e92f81a5e80b")
-		(property "Reference" "#PWR093"
+		(property "Reference" "#PWR0122"
 			(at 134.62 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -4805,7 +4888,7 @@
 		(instances
 			(project "BILLEE_Science_Control_Module_V1"
 				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/d9bdcb07-506c-4c87-923e-d52824c363f0"
-					(reference "#PWR093")
+					(reference "#PWR0122")
 					(unit 1)
 				)
 			)
@@ -4906,6 +4989,160 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+12V")
+		(at 63.5 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "290c9a92-3852-4948-9583-fa1b5e90fe3b")
+		(property "Reference" "#PWR0119"
+			(at 63.5 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+6V"
+			(at 63.5 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 63.5 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "216b019a-dc70-4b61-8422-e71fe85af3c4")
+		)
+		(instances
+			(project "BILLEE_Science_Control_Module_V1"
+				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/d9bdcb07-506c-4c87-923e-d52824c363f0"
+					(reference "#PWR0119")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 63.5 29.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2f517e96-ff58-4d10-8ff0-019dbf50d3cd")
+		(property "Reference" "#PWR0118"
+			(at 63.5 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+6V"
+			(at 63.5 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 63.5 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4c2f3b6e-a472-49f7-af64-5b589a0587c7")
+		)
+		(instances
+			(project "BILLEE_Science_Control_Module_V1"
+				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/d9bdcb07-506c-4c87-923e-d52824c363f0"
+					(reference "#PWR0118")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 184.15 49.53 0)
 		(unit 1)
@@ -4917,7 +5154,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "344190f6-ec26-47fa-a0c2-2f415f84935d")
-		(property "Reference" "#PWR095"
+		(property "Reference" "#PWR0124"
 			(at 184.15 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -4977,7 +5214,7 @@
 		(instances
 			(project "BILLEE_Science_Control_Module_V1"
 				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/d9bdcb07-506c-4c87-923e-d52824c363f0"
-					(reference "#PWR095")
+					(reference "#PWR0124")
 					(unit 1)
 				)
 			)
@@ -5081,7 +5318,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 69.85 31.75 0)
+		(at 72.39 31.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5091,8 +5328,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "47753b1f-2a9a-46f0-9c83-6e534edbad38")
-		(property "Reference" "#PWR091"
-			(at 69.85 38.1 0)
+		(property "Reference" "#PWR0120"
+			(at 72.39 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5103,7 +5340,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 69.85 36.83 0)
+			(at 72.39 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5113,7 +5350,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 69.85 31.75 0)
+			(at 72.39 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5124,7 +5361,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 31.75 0)
+			(at 72.39 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5135,7 +5372,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 69.85 31.75 0)
+			(at 72.39 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5151,7 +5388,7 @@
 		(instances
 			(project "BILLEE_Science_Control_Module_V1"
 				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/d9bdcb07-506c-4c87-923e-d52824c363f0"
-					(reference "#PWR091")
+					(reference "#PWR0120")
 					(unit 1)
 				)
 			)
@@ -5169,7 +5406,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "528e5912-7d99-4480-9482-41d011d0431f")
-		(property "Reference" "#PWR085"
+		(property "Reference" "#PWR0110"
 			(at 39.37 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -5229,7 +5466,7 @@
 		(instances
 			(project "BILLEE_Science_Control_Module_V1"
 				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/d9bdcb07-506c-4c87-923e-d52824c363f0"
-					(reference "#PWR085")
+					(reference "#PWR0110")
 					(unit 1)
 				)
 			)
@@ -5237,7 +5474,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 71.12 46.99 0)
+		(at 73.66 46.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5246,8 +5483,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "61b5a826-6851-40c9-ab90-40f848cce0fd")
-		(property "Reference" "#PWR092"
-			(at 71.12 53.34 0)
+		(property "Reference" "#PWR0121"
+			(at 73.66 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5258,7 +5495,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 68.326 46.736 0)
+			(at 70.866 46.736 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5268,7 +5505,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 71.12 46.99 0)
+			(at 73.66 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5279,7 +5516,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 46.99 0)
+			(at 73.66 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5290,7 +5527,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 71.12 46.99 0)
+			(at 73.66 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5306,7 +5543,84 @@
 		(instances
 			(project "BILLEE_Science_Control_Module_V1"
 				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/d9bdcb07-506c-4c87-923e-d52824c363f0"
-					(reference "#PWR092")
+					(reference "#PWR0121")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 45.72 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "69a22707-ddb8-46c9-a943-a9f004007d07")
+		(property "Reference" "#PWR0111"
+			(at 45.72 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+6V"
+			(at 45.72 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.72 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 45.72 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "93d6b8e5-0ee2-4996-94b2-120354d02e75")
+		)
+		(instances
+			(project "BILLEE_Science_Control_Module_V1"
+				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/d9bdcb07-506c-4c87-923e-d52824c363f0"
+					(reference "#PWR0111")
 					(unit 1)
 				)
 			)
@@ -5322,9 +5636,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6e97d429-9afe-40f3-9175-e3e9dd2dbe5c")
-		(property "Reference" "#PWR086"
+		(property "Reference" "#PWR0112"
 			(at 46.99 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -5336,7 +5649,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 46.99 58.42 0)
+			(at 46.99 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5384,7 +5697,7 @@
 		(instances
 			(project "BILLEE_Science_Control_Module_V1"
 				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/d9bdcb07-506c-4c87-923e-d52824c363f0"
-					(reference "#PWR086")
+					(reference "#PWR0112")
 					(unit 1)
 				)
 			)
@@ -5402,7 +5715,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6f14e50c-6e3f-4bd6-9756-c8c579a436db")
-		(property "Reference" "#PWR094"
+		(property "Reference" "#PWR0123"
 			(at 134.62 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5462,7 +5775,7 @@
 		(instances
 			(project "BILLEE_Science_Control_Module_V1"
 				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/d9bdcb07-506c-4c87-923e-d52824c363f0"
-					(reference "#PWR094")
+					(reference "#PWR0123")
 					(unit 1)
 				)
 			)
@@ -5470,7 +5783,7 @@
 	)
 	(symbol
 		(lib_id "Motor:Motor_Servo")
-		(at 77.47 29.21 0)
+		(at 80.01 29.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5481,7 +5794,7 @@
 		(fields_autoplaced yes)
 		(uuid "73625807-03e9-4b9a-bc3a-e8a37eea18f4")
 		(property "Reference" "M11"
-			(at 86.36 27.5068 0)
+			(at 88.9 27.5068 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5492,7 +5805,7 @@
 			)
 		)
 		(property "Value" "Cache_Lid_Servo"
-			(at 86.36 30.0468 0)
+			(at 88.9 30.0468 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5503,7 +5816,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 77.47 34.036 0)
+			(at 80.01 34.036 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5514,7 +5827,7 @@
 			)
 		)
 		(property "Datasheet" "http://forums.parallax.com/uploads/attachments/46831/74481.png"
-			(at 77.47 34.036 0)
+			(at 80.01 34.036 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5525,7 +5838,7 @@
 			)
 		)
 		(property "Description" "Servo Motor (Futaba, HiTec, JR connector)"
-			(at 77.47 29.21 0)
+			(at 80.01 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5536,7 +5849,7 @@
 			)
 		)
 		(property "Purchase URL" "DIYMall 25KG/CM Digital Servo https://a.co/d/0cSCRf30"
-			(at 77.47 29.21 0)
+			(at 80.01 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5854,7 +6167,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9e258184-67e2-4d72-bc10-dec1773399ba")
-		(property "Reference" "#PWR088"
+		(property "Reference" "#PWR0114"
 			(at 46.99 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -5914,7 +6227,7 @@
 		(instances
 			(project "BILLEE_Science_Control_Module_V1"
 				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/d9bdcb07-506c-4c87-923e-d52824c363f0"
-					(reference "#PWR088")
+					(reference "#PWR0114")
 					(unit 1)
 				)
 			)
@@ -5931,7 +6244,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ae60a2d6-bb6a-4987-8642-f78349886829")
-		(property "Reference" "#PWR089"
+		(property "Reference" "#PWR0115"
 			(at 46.99 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -5991,7 +6304,7 @@
 		(instances
 			(project "BILLEE_Science_Control_Module_V1"
 				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/d9bdcb07-506c-4c87-923e-d52824c363f0"
-					(reference "#PWR089")
+					(reference "#PWR0115")
 					(unit 1)
 				)
 			)
@@ -6009,7 +6322,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c85a7e61-321b-4ec6-a989-55cb5529c248")
-		(property "Reference" "#PWR087"
+		(property "Reference" "#PWR0113"
 			(at 46.99 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -6069,7 +6382,84 @@
 		(instances
 			(project "BILLEE_Science_Control_Module_V1"
 				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/d9bdcb07-506c-4c87-923e-d52824c363f0"
-					(reference "#PWR087")
+					(reference "#PWR0113")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 52.07 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d0d1adb7-05a9-4002-824d-6e6ecc3de924")
+		(property "Reference" "#PWR0117"
+			(at 52.07 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+6V"
+			(at 52.07 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 52.07 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "430cf0d0-2bf8-41ff-8e9d-f1691f9ef26f")
+		)
+		(instances
+			(project "BILLEE_Science_Control_Module_V1"
+				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/d9bdcb07-506c-4c87-923e-d52824c363f0"
+					(reference "#PWR0117")
 					(unit 1)
 				)
 			)

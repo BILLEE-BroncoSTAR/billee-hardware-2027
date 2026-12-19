@@ -4033,7 +4033,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1f4b38c1-4c68-4c92-9c50-db247e607dbf")
-		(property "Reference" "#PWR0108"
+		(property "Reference" "#PWR097"
 			(at 184.15 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -4093,7 +4093,7 @@
 		(instances
 			(project "BILLEE_Science_Control_Module_V1"
 				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/de3d3e42-5061-4ff0-a289-ee8fdb592457"
-					(reference "#PWR0108")
+					(reference "#PWR097")
 					(unit 1)
 				)
 			)
@@ -4204,7 +4204,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2aab1c2d-8f60-456f-8710-4c6b6799bc1b")
-		(property "Reference" "#PWR0105"
+		(property "Reference" "#PWR093"
 			(at 153.67 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -4264,7 +4264,7 @@
 		(instances
 			(project "BILLEE_Science_Control_Module_V1"
 				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/de3d3e42-5061-4ff0-a289-ee8fdb592457"
-					(reference "#PWR0105")
+					(reference "#PWR093")
 					(unit 1)
 				)
 			)
@@ -4375,7 +4375,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "473c6af3-742f-411f-888a-efd93a1fdc4c")
-		(property "Reference" "#PWR074"
+		(property "Reference" "#PWR096"
 			(at 175.26 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -4435,7 +4435,7 @@
 		(instances
 			(project "BILLEE_Science_Control_Module_V1"
 				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/de3d3e42-5061-4ff0-a289-ee8fdb592457"
-					(reference "#PWR074")
+					(reference "#PWR096")
 					(unit 1)
 				)
 			)
@@ -4452,7 +4452,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "531cf0d6-ac02-4739-8da6-1a9a7f1106e2")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR091"
 			(at 127 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -4512,7 +4512,7 @@
 		(instances
 			(project "BILLEE_Science_Control_Module_V1"
 				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/de3d3e42-5061-4ff0-a289-ee8fdb592457"
-					(reference "#PWR071")
+					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -5017,7 +5017,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "82d662ec-478b-4e00-9edd-49aaff9d2c28")
-		(property "Reference" "#PWR0107"
+		(property "Reference" "#PWR092"
 			(at 135.89 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -5077,7 +5077,7 @@
 		(instances
 			(project "BILLEE_Science_Control_Module_V1"
 				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/de3d3e42-5061-4ff0-a289-ee8fdb592457"
-					(reference "#PWR0107")
+					(reference "#PWR092")
 					(unit 1)
 				)
 			)
@@ -5188,7 +5188,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "870f30da-884b-4a25-ad6e-10ea25035a34")
-		(property "Reference" "#PWR068"
+		(property "Reference" "#PWR086"
 			(at 78.74 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -5248,7 +5248,7 @@
 		(instances
 			(project "BILLEE_Science_Control_Module_V1"
 				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/de3d3e42-5061-4ff0-a289-ee8fdb592457"
-					(reference "#PWR068")
+					(reference "#PWR086")
 					(unit 1)
 				)
 			)
@@ -5367,7 +5367,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a5ad4085-a441-43c0-a03f-b8409cdbdaf4")
-		(property "Reference" "#PWR073"
+		(property "Reference" "#PWR095"
 			(at 175.26 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -5427,7 +5427,7 @@
 		(instances
 			(project "BILLEE_Science_Control_Module_V1"
 				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/de3d3e42-5061-4ff0-a289-ee8fdb592457"
-					(reference "#PWR073")
+					(reference "#PWR095")
 					(unit 1)
 				)
 			)
@@ -5444,7 +5444,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b27437d1-299b-4249-a64a-b7da8f7430f3")
-		(property "Reference" "#PWR066"
+		(property "Reference" "#PWR085"
 			(at 39.37 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -5504,7 +5504,7 @@
 		(instances
 			(project "BILLEE_Science_Control_Module_V1"
 				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/de3d3e42-5061-4ff0-a289-ee8fdb592457"
-					(reference "#PWR066")
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)
@@ -5725,7 +5725,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cb6753db-7ab0-4341-ac92-604006476d14")
-		(property "Reference" "#PWR0106"
+		(property "Reference" "#PWR088"
 			(at 87.63 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -5785,7 +5785,7 @@
 		(instances
 			(project "BILLEE_Science_Control_Module_V1"
 				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/de3d3e42-5061-4ff0-a289-ee8fdb592457"
-					(reference "#PWR0106")
+					(reference "#PWR088")
 					(unit 1)
 				)
 			)
@@ -5802,7 +5802,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d89a5a26-3e42-4d0e-98ed-caf3efc84fda")
-		(property "Reference" "#PWR0109"
+		(property "Reference" "#PWR089"
 			(at 113.03 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -5862,7 +5862,7 @@
 		(instances
 			(project "BILLEE_Science_Control_Module_V1"
 				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/de3d3e42-5061-4ff0-a289-ee8fdb592457"
-					(reference "#PWR0109")
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -5879,7 +5879,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d8b90085-5e44-4812-8975-1530c4e32a71")
-		(property "Reference" "#PWR070"
+		(property "Reference" "#PWR090"
 			(at 127 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -5939,7 +5939,7 @@
 		(instances
 			(project "BILLEE_Science_Control_Module_V1"
 				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/de3d3e42-5061-4ff0-a289-ee8fdb592457"
-					(reference "#PWR070")
+					(reference "#PWR090")
 					(unit 1)
 				)
 			)
@@ -5956,7 +5956,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e4e06b5f-87d9-40eb-ab85-c93dd7ab4631")
-		(property "Reference" "#PWR069"
+		(property "Reference" "#PWR087"
 			(at 78.74 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -6016,7 +6016,7 @@
 		(instances
 			(project "BILLEE_Science_Control_Module_V1"
 				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/de3d3e42-5061-4ff0-a289-ee8fdb592457"
-					(reference "#PWR069")
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
@@ -6034,7 +6034,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f3358d48-61bc-47f3-b9ef-aedd3d546196")
-		(property "Reference" "#PWR067"
+		(property "Reference" "#PWR084"
 			(at 35.56 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6094,7 +6094,7 @@
 		(instances
 			(project "BILLEE_Science_Control_Module_V1"
 				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/de3d3e42-5061-4ff0-a289-ee8fdb592457"
-					(reference "#PWR067")
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -6111,7 +6111,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f7f49469-363f-4f18-8f4d-f5975657ec56")
-		(property "Reference" "#PWR072"
+		(property "Reference" "#PWR094"
 			(at 161.29 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -6171,7 +6171,7 @@
 		(instances
 			(project "BILLEE_Science_Control_Module_V1"
 				(path "/0ccdd54c-cb66-4dbe-ac7e-21982bafb0a6/de3d3e42-5061-4ff0-a289-ee8fdb592457"
-					(reference "#PWR072")
+					(reference "#PWR094")
 					(unit 1)
 				)
 			)
